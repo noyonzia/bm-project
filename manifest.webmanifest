@@ -1,0 +1,31 @@
+{
+  "name": "FBT Business Lab",
+  "short_name": "FBT Lab",
+  "description": "Simulation Based Skills Training — FBT Business Lab",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F3F7FC",
+  "theme_color": "#2A4CB7",
+  "lang": "en",
+  "dir": "auto",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
